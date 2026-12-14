@@ -6,11 +6,11 @@
 
 Kitnix is a browser-based toolbox for PDF editing, document conversion, image processing, developer tasks and everyday utilities. Kitnix is designed to process user files locally in the browser, without uploading them to a remote server. Some features may have usage limits or require a paid plan.
 
-[Visit Kitnix](https://www.kitnix.tools/) · [Browse all tools](https://www.kitnix.tools/tools) · [Privacy policy](https://www.kitnix.tools/privacy) · [Tutorials](https://kitnixtechtips.blogspot.com/)
+[Visit Kitnix](https://www.kitnix.tools/) · [Browse all tools](https://www.kitnix.tools/tools) · [Privacy policy](https://www.kitnix.tools/privacy) · [Official tutorials](https://www.kitnix.tools/tutorials) · [Kitnix Tech Tips blog](https://kitnixtechtips.blogspot.com/)
 
 ## Tool directory
 
-This maintainer-provided directory lists 43 active tools from the source catalog, grouped by purpose. Live availability may change.
+This maintainer-provided directory lists 43 tools from the public sitemap dated December 13, 2026, grouped by purpose. Live availability may change.
 
 ### PDF tools
 
@@ -45,6 +45,7 @@ This maintainer-provided directory lists 43 active tools from the source catalog
 | [Metadata Remover](https://www.kitnix.tools/tools/metadata-remover) | Remove embedded image metadata. |
 | [Image Cropper](https://www.kitnix.tools/tools/image-cropper) | Crop, rotate or flip images. |
 | [HEIC to JPG](https://www.kitnix.tools/tools/heic-to-jpg) | Convert HEIC photos to JPG. |
+| [Image Upscaler](https://www.kitnix.tools/tools/image-upscaler) | Increase image resolution. |
 
 ### Developer tools
 
@@ -77,11 +78,21 @@ This maintainer-provided directory lists 43 active tools from the source catalog
 
 | Tool | What it does |
 | --- | --- |
+| [Calculator](https://www.kitnix.tools/tools/calculator) | Perform everyday arithmetic. |
 | [Timestamp Converter](https://www.kitnix.tools/tools/timestamp-converter) | Convert Unix timestamps and dates. |
 | [Percentage Calculator](https://www.kitnix.tools/tools/percentage-calculator) | Calculate percentages and changes. |
 | [Random Number Generator](https://www.kitnix.tools/tools/random-number-generator) | Generate random numbers. |
 | [Unit Converter](https://www.kitnix.tools/tools/unit-converter) | Convert measurement units. |
 | [Time Zone Converter](https://www.kitnix.tools/tools/timezone-converter) | Compare times across cities. |
+
+## Official tutorials
+
+- [How to upscale an image](https://www.kitnix.tools/tutorials/how-to-upscale-an-image)
+- [How to compress a pdf](https://www.kitnix.tools/tutorials/how-to-compress-a-pdf)
+- [How to merge pdf files](https://www.kitnix.tools/tutorials/how-to-merge-pdf-files)
+- [How to convert jpg to pdf](https://www.kitnix.tools/tutorials/how-to-convert-jpg-to-pdf)
+- [How to split a pdf](https://www.kitnix.tools/tutorials/how-to-split-a-pdf)
+- [How to compress images](https://www.kitnix.tools/tutorials/how-to-compress-images)
 
 ## Privacy and usage
 
