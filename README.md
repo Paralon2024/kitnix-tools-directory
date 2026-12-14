@@ -8,6 +8,15 @@ Kitnix is a browser-based toolbox for PDF editing, document conversion, image pr
 
 [Visit Kitnix](https://www.kitnix.tools/) · [Browse all tools](https://www.kitnix.tools/tools) · [Privacy policy](https://www.kitnix.tools/privacy) · [Official tutorials](https://www.kitnix.tools/tutorials) · [Kitnix Tech Tips blog](https://kitnixtechtips.blogspot.com/)
 
+## Documentation
+
+- [Getting started](docs/GETTING_STARTED.md) — choose a tool, process a file and save the result.
+- [Privacy and local processing](PRIVACY.md) — scope of the privacy claim and a reproducible browser test.
+- [Frequently asked questions](FAQ.md) — formats, limitations, pricing and troubleshooting.
+- [Practical workflows](tutorials/WORKFLOWS.md) — document, image and developer examples.
+- [Report a bug or request a feature](CONTRIBUTING.md) — help improve Kitnix.
+- [Machine-readable tool catalog](TOOLS.json) and [changelog](CHANGELOG.md).
+
 ## Tool directory
 
 This maintainer-provided directory lists 43 tools from the public sitemap dated December 13, 2026, grouped by purpose. Live availability may change.
@@ -104,4 +113,4 @@ Please use GitHub Issues to report broken links, suggest improvements to this di
 
 ## About this repository
 
-This is the official public tool directory maintained by Kitnix, not the application source code or an independent review. No application source code is included.
+This is the official public documentation and tool directory maintained by Kitnix, not the application source code or an independent review. No application source code is included.

@@ -1,0 +1,309 @@
+{
+  "name": "Kitnix",
+  "website": "https://www.kitnix.tools/",
+  "catalog_date": "2026-12-13",
+  "tool_count": 43,
+  "tools": [
+    {
+      "id": "jpg-to-pdf",
+      "name": "JPG to PDF",
+      "url": "https://www.kitnix.tools/tools/jpg-to-pdf",
+      "description": "Combine images into a PDF.",
+      "category": "PDF tools"
+    },
+    {
+      "id": "pdf-to-jpg",
+      "name": "PDF to JPG",
+      "url": "https://www.kitnix.tools/tools/pdf-to-jpg",
+      "description": "Convert PDF pages into images.",
+      "category": "PDF tools"
+    },
+    {
+      "id": "merge-pdf",
+      "name": "Merge PDF",
+      "url": "https://www.kitnix.tools/tools/merge-pdf",
+      "description": "Combine PDF documents.",
+      "category": "PDF tools"
+    },
+    {
+      "id": "split-pdf",
+      "name": "Split PDF",
+      "url": "https://www.kitnix.tools/tools/split-pdf",
+      "description": "Extract or split PDF pages.",
+      "category": "PDF tools"
+    },
+    {
+      "id": "compress-pdf",
+      "name": "Compress PDF",
+      "url": "https://www.kitnix.tools/tools/compress-pdf",
+      "description": "Reduce PDF file size.",
+      "category": "PDF tools"
+    },
+    {
+      "id": "pdf-editor",
+      "name": "PDF Editor",
+      "url": "https://www.kitnix.tools/tools/pdf-editor",
+      "description": "Edit, annotate and organize PDF pages.",
+      "category": "PDF tools"
+    },
+    {
+      "id": "pdf-ocr",
+      "name": "PDF OCR",
+      "url": "https://www.kitnix.tools/tools/pdf-ocr",
+      "description": "Extract text from scanned documents.",
+      "category": "PDF tools"
+    },
+    {
+      "id": "pdf-to-word",
+      "name": "PDF to Word",
+      "url": "https://www.kitnix.tools/tools/pdf-to-word",
+      "description": "Extract PDF text into Word.",
+      "category": "Document converters"
+    },
+    {
+      "id": "pdf-to-excel",
+      "name": "PDF to Excel",
+      "url": "https://www.kitnix.tools/tools/pdf-to-excel",
+      "description": "Extract text and table-like rows into Excel.",
+      "category": "Document converters"
+    },
+    {
+      "id": "word-to-pdf",
+      "name": "Word to PDF",
+      "url": "https://www.kitnix.tools/tools/word-to-pdf",
+      "description": "Convert Word documents to PDF.",
+      "category": "Document converters"
+    },
+    {
+      "id": "word-to-excel",
+      "name": "Word to Excel",
+      "url": "https://www.kitnix.tools/tools/word-to-excel",
+      "description": "Transfer Word text and tables into Excel.",
+      "category": "Document converters"
+    },
+    {
+      "id": "excel-to-pdf",
+      "name": "Excel to PDF",
+      "url": "https://www.kitnix.tools/tools/excel-to-pdf",
+      "description": "Convert spreadsheet sheets to PDF tables.",
+      "category": "Document converters"
+    },
+    {
+      "id": "text-to-pdf",
+      "name": "Text to PDF",
+      "url": "https://www.kitnix.tools/tools/text-to-pdf",
+      "description": "Convert text or Markdown to PDF.",
+      "category": "Document converters"
+    },
+    {
+      "id": "image-compressor",
+      "name": "Image Compressor",
+      "url": "https://www.kitnix.tools/tools/image-compressor",
+      "description": "Reduce image file sizes.",
+      "category": "Image tools"
+    },
+    {
+      "id": "image-resizer",
+      "name": "Image Resizer",
+      "url": "https://www.kitnix.tools/tools/image-resizer",
+      "description": "Resize images.",
+      "category": "Image tools"
+    },
+    {
+      "id": "image-converter",
+      "name": "Image Converter",
+      "url": "https://www.kitnix.tools/tools/image-converter",
+      "description": "Convert JPG, PNG and WebP.",
+      "category": "Image tools"
+    },
+    {
+      "id": "metadata-remover",
+      "name": "Metadata Remover",
+      "url": "https://www.kitnix.tools/tools/metadata-remover",
+      "description": "Remove embedded image metadata.",
+      "category": "Image tools"
+    },
+    {
+      "id": "image-cropper",
+      "name": "Image Cropper",
+      "url": "https://www.kitnix.tools/tools/image-cropper",
+      "description": "Crop, rotate or flip images.",
+      "category": "Image tools"
+    },
+    {
+      "id": "heic-to-jpg",
+      "name": "HEIC to JPG",
+      "url": "https://www.kitnix.tools/tools/heic-to-jpg",
+      "description": "Convert HEIC photos to JPG.",
+      "category": "Image tools"
+    },
+    {
+      "id": "image-upscaler",
+      "name": "Image Upscaler",
+      "url": "https://www.kitnix.tools/tools/image-upscaler",
+      "description": "Increase image resolution.",
+      "category": "Image tools"
+    },
+    {
+      "id": "qr-generator",
+      "name": "QR Generator",
+      "url": "https://www.kitnix.tools/tools/qr-generator",
+      "description": "Create QR codes from text or URLs.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "image-base64",
+      "name": "Image Base64",
+      "url": "https://www.kitnix.tools/tools/image-base64",
+      "description": "Encode and decode images.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "json-formatter",
+      "name": "JSON Formatter",
+      "url": "https://www.kitnix.tools/tools/json-formatter",
+      "description": "Format, validate and minify JSON.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "url-encoder-decoder",
+      "name": "URL Encoder / Decoder",
+      "url": "https://www.kitnix.tools/tools/url-encoder-decoder",
+      "description": "Encode or decode URL components.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "uuid-generator",
+      "name": "UUID Generator",
+      "url": "https://www.kitnix.tools/tools/uuid-generator",
+      "description": "Generate UUID v4 identifiers.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "hash-generator",
+      "name": "Hash Generator",
+      "url": "https://www.kitnix.tools/tools/hash-generator",
+      "description": "Generate SHA hashes from text.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "password-generator",
+      "name": "Password Generator",
+      "url": "https://www.kitnix.tools/tools/password-generator",
+      "description": "Generate random passwords.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "color-converter",
+      "name": "Color Converter",
+      "url": "https://www.kitnix.tools/tools/color-converter",
+      "description": "Convert HEX, RGB and HSL colors.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "text-base64",
+      "name": "Text Base64",
+      "url": "https://www.kitnix.tools/tools/text-base64",
+      "description": "Encode or decode text.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "json-to-csv",
+      "name": "JSON to CSV",
+      "url": "https://www.kitnix.tools/tools/json-to-csv",
+      "description": "Convert JSON objects to CSV.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "csv-to-json",
+      "name": "CSV to JSON",
+      "url": "https://www.kitnix.tools/tools/csv-to-json",
+      "description": "Convert CSV rows to JSON.",
+      "category": "Developer tools"
+    },
+    {
+      "id": "word-counter",
+      "name": "Word & Character Counter",
+      "url": "https://www.kitnix.tools/tools/word-counter",
+      "description": "Count words and characters.",
+      "category": "Text tools"
+    },
+    {
+      "id": "text-case-converter",
+      "name": "Text Case Converter",
+      "url": "https://www.kitnix.tools/tools/text-case-converter",
+      "description": "Change text capitalization.",
+      "category": "Text tools"
+    },
+    {
+      "id": "dummy-text-generator",
+      "name": "DevIpsum",
+      "url": "https://www.kitnix.tools/tools/dummy-text-generator",
+      "description": "Generate sample text in multiple formats.",
+      "category": "Text tools"
+    },
+    {
+      "id": "find-replace",
+      "name": "Find & Replace",
+      "url": "https://www.kitnix.tools/tools/find-replace",
+      "description": "Find and replace text.",
+      "category": "Text tools"
+    },
+    {
+      "id": "subtitle-converter",
+      "name": "Subtitle Converter",
+      "url": "https://www.kitnix.tools/tools/subtitle-converter",
+      "description": "Convert subtitle formats.",
+      "category": "Text tools"
+    },
+    {
+      "id": "word-unscrambler",
+      "name": "Word Unscrambler",
+      "url": "https://www.kitnix.tools/tools/word-unscrambler",
+      "description": "Find words from letters.",
+      "category": "Text tools"
+    },
+    {
+      "id": "calculator",
+      "name": "Calculator",
+      "url": "https://www.kitnix.tools/tools/calculator",
+      "description": "Perform everyday arithmetic.",
+      "category": "Everyday utilities"
+    },
+    {
+      "id": "timestamp-converter",
+      "name": "Timestamp Converter",
+      "url": "https://www.kitnix.tools/tools/timestamp-converter",
+      "description": "Convert Unix timestamps and dates.",
+      "category": "Everyday utilities"
+    },
+    {
+      "id": "percentage-calculator",
+      "name": "Percentage Calculator",
+      "url": "https://www.kitnix.tools/tools/percentage-calculator",
+      "description": "Calculate percentages and changes.",
+      "category": "Everyday utilities"
+    },
+    {
+      "id": "random-number-generator",
+      "name": "Random Number Generator",
+      "url": "https://www.kitnix.tools/tools/random-number-generator",
+      "description": "Generate random numbers.",
+      "category": "Everyday utilities"
+    },
+    {
+      "id": "unit-converter",
+      "name": "Unit Converter",
+      "url": "https://www.kitnix.tools/tools/unit-converter",
+      "description": "Convert measurement units.",
+      "category": "Everyday utilities"
+    },
+    {
+      "id": "timezone-converter",
+      "name": "Time Zone Converter",
+      "url": "https://www.kitnix.tools/tools/timezone-converter",
+      "description": "Compare times across cities.",
+      "category": "Everyday utilities"
+    }
+  ]
+}
