@@ -1,13 +1,12 @@
-
 # Kitnix — Privacy-first online tools
-
-[![Kitnix homepage — Simple tools. Done fast.](assets/kitnix-homepage.webp)](https://www.kitnix.tools/
 
 **Your files. Your device. Your privacy.**
 
 Kitnix is a browser-based toolbox for PDF editing, document conversion, image processing, developer tasks and everyday utilities. Kitnix is designed to process user files locally in the browser, without uploading them to a remote server. Some features may have usage limits or require a paid plan.
 
 [Visit Kitnix](https://www.kitnix.tools/) · [Browse all tools](https://www.kitnix.tools/tools) · [Privacy policy](https://www.kitnix.tools/privacy) · [Official tutorials](https://www.kitnix.tools/tutorials) · [Kitnix Tech Tips blog](https://kitnixtechtips.blogspot.com/)
+
+[![Kitnix homepage — Simple tools. Done fast.](assets/kitnix-homepage.webp)](https://www.kitnix.tools/)
 
 ## Documentation
 
