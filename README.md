@@ -1,6 +1,7 @@
-[![Kitnix homepage — Simple tools. Done fast.](assets/kitnix-homepage.webp)](https://www.kitnix.tools/)
 
 # Kitnix — Privacy-first online tools
+
+[![Kitnix homepage — Simple tools. Done fast.](assets/kitnix-homepage.webp)](https://www.kitnix.tools/
 
 **Your files. Your device. Your privacy.**
 
