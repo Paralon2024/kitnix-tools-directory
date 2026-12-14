@@ -10,7 +10,7 @@ Kitnix is a browser-based toolbox for PDF editing, document conversion, image pr
 
 ## Tool directory
 
-This maintainer-provided directory lists 41 active tools from the source catalog, grouped by purpose. Live availability may change.
+This maintainer-provided directory lists 43 active tools from the source catalog, grouped by purpose. Live availability may change.
 
 ### PDF tools
 
